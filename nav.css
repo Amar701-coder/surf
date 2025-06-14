@@ -1,0 +1,39 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+li,
+a {
+  text-decoration: none;
+  list-style: none;
+  font-size: 18px;
+  font-weight: 600;
+  display: inline-block;
+}
+.headings {
+  font-size: 50px;
+  font-family: "Kings", cursive;
+  font-weight: 400;
+  font-style: normal;
+ text-align: center;
+}
+header {
+  padding: 30px 10%;
+}
+.logo {
+  width: 60px;
+  cursor: pointer;
+}
+nav li {
+  padding: 0px 20px;
+}
+nav li a {
+  transition: all 0.3s ease 0s;
+}
+nav li a:hover {
+  color: aquamarine;
+}
+.m-header {
+  text-align: center;
+}
